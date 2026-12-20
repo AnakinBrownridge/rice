@@ -17,7 +17,12 @@ Quickshell tutorial (I have no idea how to code)
 Visual Studio (for coding this app)
 # The QT Company
 QT
-# GitHub Copilot (AI) 
+# GitHub Copilot (AI agent) 
 Assisting me with code and making some of it
 
 # Thanks!
+
+
+
+
+*bring back Copilot Workspace!!!!*
